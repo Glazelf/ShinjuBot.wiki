@@ -12,7 +12,10 @@ Currently supported inputs:
 * DUp
 * DDown
 #### CStick
-* WIP
+* Left
+* Right
+* Up
+* Down
 #### Buttons
 * A
 * B
