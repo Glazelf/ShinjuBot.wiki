@@ -3,20 +3,24 @@ The following commands can be used with this bot:
 
 ### Inputs
 * `<button>`: Pushes the specified button.
-  * Currently supported buttons:
-    * A
-    * B
-    * Y
-    * X
-    * L
-    * R
-    * Plus
-    * Minus
-    * DLeft
-    * DRight
-    * DUp
-    * DDown
-  * Directions starting with D refer to D-Pad buttons.
+  
+Currently supported inputs:  
+#### DPad
+* DLeft
+* DRight
+* DUp
+* DDown
+#### CStick
+* WIP
+#### Buttons
+* A
+* B
+* Y
+* X
+* L
+* R
+* Plus
+* Minus
 
 ### Other
 * `detach`: Detaches the controller. 
