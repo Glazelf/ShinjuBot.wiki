@@ -16,7 +16,7 @@ The following commands can be used with this bot:
     * DRight
     * DUp
     * DDown
-      * Directions starting with D refer to D-Pad buttons.
+  * Directions starting with D refer to D-Pad buttons.
 
 ### Other
 * `detach`: Detaches the controller. 
