@@ -8,6 +8,7 @@ This config file requires the following fields:
 After filling in the config.json fields and creating a database, you can start the bot by running the following command in the root folder of the repository:  
 * `node bot.js`
 
+### Fields config.json
 * `ownerID`: ID of the person hosting the bot, grants access to owner only commands.
 * `token`: Bot login token.
   * You can request this by creating an application at the [Discord Developer Portal](https://discord.com/developers/applications).
