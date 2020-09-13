@@ -11,11 +11,11 @@ Currently supported inputs:
 * Right
 * Up
 * Down
+* L3
 * RLeft
 * RRight
 * RUp
 * RDown
-* L3
 * R3
 #### DPad
 * DLeft
