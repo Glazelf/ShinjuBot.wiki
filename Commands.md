@@ -16,6 +16,8 @@ Currently supported inputs:
 * Right
 * Up
 * Down
+* L3
+* R3
 #### Buttons
 * A
 * B
@@ -23,6 +25,8 @@ Currently supported inputs:
 * X
 * L
 * R
+* ZL
+* ZR
 * Plus
 * Minus
 
