@@ -6,11 +6,6 @@ Documentation assumes the default prefix `!` is used.
 * `!<button>`: Pushes the specified button.
   
 Currently supported inputs:  
-#### DPad
-* DLeft
-* DRight
-* DUp
-* DDown
 #### CStick
 * Left
 * Right
@@ -18,6 +13,11 @@ Currently supported inputs:
 * Down
 * L3
 * R3
+#### DPad
+* DLeft
+* DRight
+* DUp
+* DDown
 #### Buttons
 * A
 * B
