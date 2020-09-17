@@ -37,5 +37,6 @@ Currently supported inputs:
 ### Other
 * `!detach`: Detaches the controller. 
   * Requires owner permission.
+* `!friendcode`: Shows the bot's friend code.
 * `!info`: Displays general information about the bot.
 * `!ping`: Pings the bot.
